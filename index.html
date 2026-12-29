@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>判断力笔记</title><style>:root{font:16px/1.55 system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;color:#142c32;background:#edf4f3;--ink:#142c32;--sub:#435f63;--line:#d6e4e1;--strong:#085f51;--panel:#fff;--mint:#e6f5ed}*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0}header{background:#f9fcfb;border-bottom:1px solid var(--line)}.wrap{max-width:1200px;margin:auto;padding-inline:clamp(16px,4vw,44px)}.top,.section-head,.dialogTitle{display:flex;justify-content:space-between;align-items:center;gap:12px}.top{min-height:64px}.brand,.toplinks,.intro-buttons,.actions,.score{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.brand{font-weight:750}.mark{display:grid;place-items:center;border-radius:12px;width:36px;height:36px;background:var(--strong);color:white;font-size:25px}.intro{margin:26px 0 22px;padding:clamp(24px,5vw,52px);border-radius:26px;background:linear-gradient(117deg,#102f37,#064d47 70%,#11665a);color:white}.intro h1{font-size:clamp(2rem,5vw,3.9rem);letter-spacing:-.045em;line-height:1.16;margin:12px 0}.intro p:not(.eyebrow){color:#ddf1eb;margin:14px 0 20px}.intro .pill{background:#23574f;color:#e7f7f1}.intro .secondary{color:var(--ink)}.eyebrow{font-size:.84rem;letter-spacing:.07em;font-weight:750;margin:0 0 5px}.intro .eyebrow{color:#bfe7d4}.mobile{display:none}.columns{display:grid;grid-template-columns:minmax(0,2fr) minmax(250px,1fr);gap:18px;align-items:start}.panel{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:clamp(16px,3vw,26px);box-shadow:0 4px 18px #183b3510}aside .panel+ .panel{margin-top:18px}.panel h2,dialog h2{margin:0;font-size:1.25rem}.section-head{margin-bottom:18px}.two{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}.compact{align-items:center}.needed{font-size:.8rem;color:var(--sub);font-weight:400}.muted{color:var(--sub);font-size:.9rem}.pill{font-size:.83rem;border-radius:999px;padding:4px 10px;background:#eaf3f2;color:#234e48;display:inline-block}.score{margin-top:12px}.score strong{font-size:2.2rem;color:var(--strong);line-height:1}.score p{margin:0;color:var(--sub);font-size:.85rem}label{display:block;margin:12px 0 5px;font-weight:690;font-size:.92rem}input:not([type=range]),textarea,select{font:inherit;width:100%;padding:10px 12px;background:#f9fcfb;border:1px solid #a9c3bc;border-radius:11px;color:var(--ink)}textarea{resize:vertical;min-height:88px}input[type=range]{width:100%;accent-color:var(--strong);min-height:32px}fieldset{margin:14px 0 16px;border:1px solid var(--line);border-radius:14px;min-inline-size:0;padding:6px 13px 12px}legend{font-weight:750;padding:0 6px}legend small{font-weight:400;color:var(--sub);margin-left:7px}fieldset p{margin:4px 0}.actions{margin-top:14px}button{font:inherit;font-weight:700;color:white;background:var(--strong);border:1px solid transparent;border-radius:12px;padding:9px 14px;cursor:pointer;min-height:43px}button:hover{filter:brightness(.94)}button.secondary{color:#12463c;background:var(--mint);border-color:#c6e1d6}button.quiet{background:transparent;color:#12463c;border-color:#c6d9d5}button:disabled{opacity:.56;cursor:wait}:focus-visible{outline:3px solid #087f72;outline-offset:3px}.notice{font-size:.9rem;color:#075b4b;margin:10px 0 0}.notice:empty{display:none}.review{margin-top:18px;padding:15px;border:1px solid var(--line);border-radius:14px;background:#f6fbf9}.review h3{margin:0}.review button{margin-top:8px}#reply{white-space:pre-wrap;overflow-wrap:anywhere}#entries{margin-top:10px}.entry{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:5px;margin-top:6px;align-items:center}.entry .pick{text-align:left;overflow-wrap:anywhere;color:#15382f;background:#eef7f4}.entry .pick[aria-current=true]{border-color:#0c6957}.entry .pick small{display:block;font-weight:500}.entry .del{font-size:.83rem;padding:6px}.backups{border-top:1px solid var(--line);padding-top:12px;gap:6px}.empty{font-size:.9rem;color:var(--sub)}footer{text-align:center;color:var(--sub);font-size:.85rem;padding:22px 0}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}dialog{max-width:min(650px,calc(100vw - 28px));border:1px solid var(--line);border-radius:20px;color:var(--ink);padding:22px}dialog::backdrop{background:#0a252ab8}#sendDialog button{margin-top:10px}#pct{font-weight:750;color:var(--strong)}
+@media(max-width:780px){.columns{grid-template-columns:1fr}.intro{margin-top:16px}.toplinks{gap:5px}button{min-height:44px}}@media(max-width:490px){.two{grid-template-columns:1fr}.mobile{display:block}.intro{border-radius:18px}.panel{border-radius:16px}.top{min-height:60px}}
+</style></head>
+<body>
+<header><div class="wrap top"><div class="brand"><span class="mark" aria-hidden="true">◇</span><span>判断力笔记</span></div><div class="toplinks"><button id="new" class="secondary" type="button">新建</button><button id="settings" class="quiet" type="button">AI 与隐私</button></div></div></header>
+<main class="wrap">
+<section class="intro"><p class="eyebrow">私人决策日志</p><h1>把判断写下来，<br class="mobile">让结果说话。</h1><p>把事实和推测分开，做一个能验证的预测。结果出来后，再回来看看自己哪里想对了。</p><div class="intro-buttons"><button id="sample" class="secondary" type="button">试用一条示例</button><span id="aiBadge" class="pill">记录只保存在这个浏览器</span></div></section>
+<div class="columns">
+<section class="panel editor" aria-labelledby="editorTitle">
+<div class="section-head"><div><p class="eyebrow">编辑台</p><h2 id="editorTitle">写一条判断</h2></div><span id="recordState" class="pill">尚未保存</span></div>
+<form id="editor">
+<label for="event">我在判断什么？ <span class="needed">必填</span></label><input id="event" name="event" maxlength="180" required placeholder="例如：我应该优先投质量数字化岗位吗？">
+<div class="two">
+<div><label for="facts">我知道的事实</label><textarea id="facts" name="facts" maxlength="1200" placeholder="能核对的观察、数据或原话"></textarea></div>
+<div><label for="guess">我对事实的解释</label><textarea id="guess" name="guess" maxlength="1000" placeholder="我的猜测、判断或偏好"></textarea></div>
+<div><label for="counter">什么会推翻我的判断？</label><textarea id="counter" name="counter" maxlength="1000" placeholder="反证、遗漏，或其他可能的解释"></textarea></div>
+<div><label for="experiment">最小验证动作</label><textarea id="experiment" name="experiment" maxlength="800" placeholder="一个低成本、能带来新信息的动作"></textarea></div>
+</div>
+<fieldset><legend>做一条能复盘的预测 <small>选填</small></legend>
+<p class="muted" id="forecastHint">写一个能判定「是／否」的事件和截止日。首次保存后锁定，避免事后改成更容易猜中的版本。</p>
+<label for="prediction">到那一天，什么事会发生？</label><input id="prediction" name="prediction" maxlength="350" placeholder="例如：两周内至少收到一次相关岗位初筛">
+<div class="two compact"><div><label for="due">验证日</label><input id="due" name="due" type="date"></div><div><label for="p">我认为它会发生的概率 <span id="pct">60%</span></label><input id="p" name="p" type="range" min="0" max="100" value="60"></div></div>
+</fieldset>
+<div class="actions"><button type="submit">保存笔记</button><button id="reviewAI" type="button" class="secondary">请 AI 复核</button></div>
+<p class="notice" id="notice" role="status"></p>
+</form>
+<section id="reviewPane" class="review" hidden><h3>结果复盘</h3><p class="muted" id="forecastSummary"></p>
+<label for="outcome">预测发生了吗？</label><select id="outcome"><option value="">待验证</option><option value="yes">发生了</option><option value="no">没有发生</option><option value="unknown">无法确认（不评分）</option></select>
+<label for="result">实际结果和下次要改什么</label><textarea id="result" maxlength="1200" placeholder="写事实，再写一条下次的改法"></textarea><button id="saveReview" class="secondary" type="button">保存复盘</button></section>
+<section class="review" id="aiAnswer" hidden><h3>AI 复核 · 第二意见</h3><p class="muted">AI 可能错，不替你做决定。输出仅在此页暂时显示。</p><div id="reply" aria-live="polite"></div></section>
+</section>
+<aside>
+<section class="panel stats"><p class="eyebrow">判断校准</p><h2>用结果复盘</h2><div class="score"><strong id="score">—</strong><div><b>Brier 分数</b><p>越接近 0 越好</p></div></div><p id="statsNote" class="muted">只有结果明确的预测才计分。样本少时不要解读成能力排名。</p></section>
+<section class="panel history"><div class="section-head"><h2>我的笔记</h2><span id="count" class="pill">0 条</span></div>
+<label for="search" class="sr">搜索笔记</label><input id="search" type="search" placeholder="搜索标题或事实">
+<div id="entries"></div>
+<div class="actions backups"><button type="button" class="quiet" id="export">导出备份</button><button type="button" class="quiet" id="import">导入备份</button><input type="file" id="importFile" accept=".json,application/json" hidden></div></section>
+</aside>
+</div>
+<footer>不设打卡，也不追求每次都对。有一条值得回看的判断就够了。</footer>
+</main>
+<dialog id="configDialog"><div class="dialogTitle"><h2>AI 与隐私</h2><button type="button" data-close="configDialog" class="quiet">关闭</button></div>
+<p id="configStatus"></p><p>笔记保存在当前浏览器、本地存储未加密；同一台设备换浏览器、清缓存或用无痕模式，可能看不到原记录。可用 JSON 文件备份，不含 API 密钥。</p><p>启动「连接 AI」版本时，在本机窗口填写服务商地址、模型和密钥。密钥不保存到浏览器或笔记。AI 请求可能计费；发送后的保留规则由服务商决定。</p>
+<p>不要把公司内部资料、身份证号或其他敏感信息发给外部模型。先用虚构例子测试即可。</p></dialog>
+<dialog id="sendDialog"><div class="dialogTitle"><h2>发送前确认</h2><button type="button" class="quiet" data-close="sendDialog">取消</button></div><p id="sendTo"></p><label for="preview">这就是将发给模型的笔记内容，可先删掉敏感信息</label><textarea id="preview" rows="11" maxlength="7500"></textarea><button type="button" id="sendAI">发送给 AI</button></dialog>
+<script>(function(root,factory){const api=factory();if(typeof module==='object')module.exports=api;else root.MetaLogic=api;})(globalThis,()=>{
+const limits={event:180,facts:1200,guess:1000,counter:1000,experiment:800,prediction:350,due:10};
+const text=(s,n)=>typeof s==='string'?s.trim().slice(0,n):'';
+const prob=x=>Math.min(100,Math.max(0,Number.isFinite(Number(x))?Number(x):50));
+function save(d,old,id,now){
+ const clean=Object.fromEntries(Object.entries(limits).map(([k,n])=>[k,text(d[k],n)]));
+ if(!clean.event)throw Error('先写一句你在判断什么。');
+ const f=old?.forecast || (clean.prediction&&clean.due?{prediction:clean.prediction,due:clean.due,p:prob(d.p),at:now}:null);
+ return {...clean,id,created:old?.created||now,updated:now,forecast:f,p:prob(d.p),outcome:old?.outcome||'',result:old?.result||'',reviewed:old?.reviewed||''};
+}
+function settle(d,outcome,result,now){if(!d.forecast||!['yes','no','unknown',''].includes(outcome))throw Error('请先保存一条可验证的预测。');return {...d,outcome,result:text(result,1200),reviewed:outcome?now:''};}
+function score(all){const items=all.filter(x=>x.forecast&&['yes','no'].includes(x.outcome));return items.length?items.reduce((s,d)=>s+(d.forecast.p/100-(d.outcome==='yes'?1:0))**2,0)/items.length:null;}
+function preview(d){return [['正在判断',d.event],['事实',d.facts],['我的解释',d.guess],['反证或替代解释',d.counter],['最小验证动作',d.experiment],['可验证预测',(d.forecast?.prediction||d.prediction)],['验证日',(d.forecast?.due||d.due)],['主观概率',(d.forecast||d.prediction)?String(d.forecast?.p??prob(d.p))+'%':'']].filter(x=>x[1]).map(x=>x[0]+'：'+x[1]).join('\n');}
+function restore(all){
+ if(!Array.isArray(all)||all.length>1000)throw Error('不是有效的笔记备份。');
+ const ids=new Set();
+ return all.map(x=>{if(!x||typeof x.id!=='string'||!x.id||x.id.length>128||ids.has(x.id))throw Error('备份的记录 ID 无效或重复。');ids.add(x.id);
+ let y=save(x,undefined,x.id,text(x.created,40));
+ if(x.forecast){const f=x.forecast;if(!f.prediction||!/^\d{4}-\d{2}-\d{2}$/.test(f.due)||typeof f.p!=='number'||!(f.p>=0&&f.p<=100))throw Error('备份的预测无效。');y.forecast={prediction:text(f.prediction,350),due:f.due,p:f.p,at:text(f.at,40)};}
+ y.updated=text(x.updated,40);if(x.outcome)y=settle(y,x.outcome,x.result,text(x.reviewed,40));return y;});
+}
+return {save,settle,score,preview,restore};
+});
+</script><script>'use strict';
+const M=window.MetaLogic,$=id=>document.getElementById(id);
+const storageKey='metanote.decisions.v1';
+let records=[], selected=null, changed=false, config={enabled:false}, aiRun=0;
+const fields=['event','facts','guess','counter','experiment','prediction','due','p'];
+const now=()=>new Date().toISOString();
+const unique=()=>globalThis.crypto?.randomUUID?.()||'note-'+Date.now()+'-'+Math.random().toString(36).slice(2);
+const notice=s=>{$('notice').textContent=s;};
+function read(d){return d?{...Object.fromEntries(fields.map(k=>[k,d[k]??(k==='p'?60:'')])),...d}:{...Object.fromEntries(fields.map(k=>[k,$(k).value])),p:Number($('p').value)};}
+function persist(list){
+ try{localStorage.setItem(storageKey,JSON.stringify(list));records=list;return true;}
+ catch(_){notice('本浏览器没有写入记录。请检查存储权限或空间，再试一次；旧备份不会被覆盖。');return false;}
+}
+try{const raw=localStorage.getItem(storageKey);if(raw)records=M.restore(JSON.parse(raw));}
+catch(_){notice('读不到本地数据。你可以导入已保存的 JSON 备份。');}
+function byId(){return records.find(x=>x.id===selected);}
+function today(offset=0){const d=new Date();d.setDate(d.getDate()+offset);return [d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-');}
+function open(d,draft=false){
+ selected=draft?null:d?.id||null;changed=!!draft;
+ aiRun++;$('aiAnswer').hidden=true;$('reply').textContent='';$('sendAI').disabled=false;
+ const val=d?read(d):{p:60};
+ for(const k of fields)$(k).value=val[k]??'';
+ if(d?.forecast)for(const k of ['prediction','due','p'])$(k).value=d.forecast[k];
+ for(const k of ['prediction','due','p'])$(k).disabled=!!d?.forecast;
+ $('pct').textContent=$('p').value+'%';
+ $('forecastHint').textContent=d?.forecast?'原始预测已锁定。验证日到了，再到下方记录实际结果。':'写一个能判定「是／否」的事件和截止日。首次保存后锁定，避免事后改写。';
+ $('recordState').textContent=d&&!draft?'已保存':'尚未保存';
+ $('editorTitle').textContent=d&&!draft?'编辑判断':'写一条判断';
+ $('reviewPane').hidden=!d?.forecast;
+ $('forecastSummary').textContent=d?.forecast?d.forecast.prediction+' ｜ '+d.forecast.due+' ｜ '+d.forecast.p+'%':'';
+ $('outcome').value=d?.outcome||'';$('result').value=d?.result||'';
+ notice('');render();
+}
+const canLeave=()=>!changed||window.confirm('这页还有未保存的修改。确定离开？');
+function render(){
+ $('count').textContent=records.length+' 条';
+ const done=records.filter(x=>x.forecast&&['yes','no'].includes(x.outcome)).length;
+ const overdue=records.filter(x=>x.forecast&&!x.outcome&&x.forecast.due<=today()).length;
+ const score=M.score(records);$('score').textContent=score===null?'—':score.toFixed(3);
+ $('statsNote').textContent=done+' 条有明确结果 · '+overdue+' 条到期未复盘。分数是每次「概率与实际结果之差的平方」的平均值；样本少时只当提示。';
+ const q=$('search').value.trim().toLowerCase();
+ const found=records.filter(x=>[x.event,x.facts].some(z=>z.toLowerCase().includes(q))).sort((a,b)=>b.updated.localeCompare(a.updated));
+ const el=$('entries');el.replaceChildren();
+ if(!found.length){const p=document.createElement('p');p.className='empty';p.textContent=q?'没找到匹配笔记。':'还没有记录。先写一条，或试用示例。';el.append(p);return;}
+ for(const d of found){
+  const row=document.createElement('div');row.className='entry';
+  const pick=document.createElement('button');pick.type='button';pick.className='pick';pick.textContent=d.event;
+  if(d.id===selected)pick.setAttribute('aria-current','true');
+  const sub=document.createElement('small');sub.textContent=d.outcome?'已复盘':d.forecast?(d.forecast.due<=today()?'可复盘':'验证日 '+d.forecast.due):'仅记录';
+  pick.append(sub);pick.onclick=()=>{if(canLeave()){open(d);$('editorTitle').scrollIntoView({block:'start'});}};
+  const del=document.createElement('button');del.type='button';del.className='quiet del';del.textContent='删除';del.setAttribute('aria-label','删除：'+d.event);
+  del.onclick=()=>{if(confirm('删除这条笔记及其复盘？')&&persist(records.filter(x=>x.id!==d.id))){if(selected===d.id)open();else render();notice('已删除这条笔记。');}};
+  row.append(pick,del);el.append(row);
+ }
+}
+$('editor').addEventListener('input',()=>{changed=true;$('pct').textContent=$('p').value+'%';$('recordState').textContent='有未保存修改';});
+for(const k of ['outcome','result'])$(k).addEventListener('input',()=>{changed=true;});
+window.addEventListener('beforeunload',e=>{if(changed){e.preventDefault();e.returnValue=true;}});
+$('editor').addEventListener('submit',e=>{
+ e.preventDefault();try{
+ const old=byId(), data=read();
+ if(!old?.forecast&&Boolean(data.prediction.trim())!==Boolean(data.due))throw Error('预测和验证日请同时填写，或都留空。');
+ if(!old?.forecast&&data.due&&data.due<today())throw Error('验证日不能早于今天。');
+ let d=M.save(data,old,old?.id||unique(),now());
+ if(old?.forecast&&($('outcome').value!==old.outcome||$('result').value!==old.result))
+ d=M.settle(d,$('outcome').value,$('result').value,now());
+ if(persist([...records.filter(x=>x.id!==d.id),d])){open(d);notice('已保存在当前浏览器。');}
+ }catch(err){notice(err.message);}
+});
+$('saveReview').onclick=()=>{$('editor').requestSubmit();};
+$('new').onclick=()=>{if(canLeave()){open();$('event').focus();}};
+$('sample').onclick=()=>{if(canLeave()){open({event:'我应该优先投质量数字化岗位吗？',facts:'我做过质量工作；我提出过一次表单自动化需求，由 IT 实施。',guess:'业务侧的需求分析可能比研发岗更适合我。',counter:'有些写着“业务”的岗位，其实也要求独立开发或多年实施经验。',experiment:'挑 3 条 JD，逐条核实开发要求，再投符合条件的岗位。',prediction:'验证日前，至少收到一个匹配岗位的初筛邀请。',due:today(14),p:60},true);$('event').focus();notice('这是虚构示例。可以修改后保存。');}};
+$('search').addEventListener('input',render);
+$('export').onclick=()=>{
+ const url=URL.createObjectURL(new Blob([JSON.stringify({version:1,decisions:records},null,2)],{type:'application/json'}));
+ const a=document.createElement('a');a.href=url;a.download='判断力笔记备份-'+today()+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);notice('已导出本地备份，不含密钥。');
+};
+$('import').onclick=()=>$('importFile').click();
+$('importFile').onchange=async e=>{
+ const f=e.target.files[0];try{if(!f)return;if(f.size>6000000)throw Error('备份文件超过 6 MB。');
+ const obj=JSON.parse(await f.text());if(obj.version!==1)throw Error('不支持这个备份版本。');
+ const list=M.restore(obj.decisions), known=new Set(records.map(x=>x.id)),incoming=list.filter(x=>!known.has(x.id));
+ if(records.length+incoming.length>1000)throw Error('合并后超过 1,000 条，请先导出并整理。');
+ if(persist([...records,...incoming])){render();notice('导入 '+incoming.length+' 条；同 ID 的 '+(list.length-incoming.length)+' 条没有覆盖。');}
+ }catch(err){notice('没有导入：'+err.message);}finally{e.target.value='';}
+};
+function status(){
+ const msg=config.enabled?'已配置 '+config.host+' · '+config.model:location.protocol==='file:'?'你打开的是独立离线版。要用 AI，请启动软件包里的「Start-AI.cmd」。':'本次没有连接 AI，可以照常记录。要连接，请用「Start-AI.cmd」重启。';
+ $('configStatus').textContent=msg;$('aiBadge').textContent=config.enabled?'AI 已配置 · 不自动发送':'本地存储 · AI 未连接';
+}
+$('settings').onclick=()=>{status();$('configDialog').showModal();};
+document.querySelectorAll('[data-close]').forEach(x=>x.onclick=()=>$(x.dataset.close).close());
+$('reviewAI').onclick=()=>{
+ if(!config.enabled){$('settings').click();return;}
+ const d=read();if(!d.event.trim()){notice('先写一句你正在判断什么。');$('event').focus();return;}
+ $('preview').value=M.preview(d);$('sendTo').textContent='将发送至 '+config.host+'，模型 '+config.model+'。不会发送历史或复盘，也不会自动保存 AI 的输出。';
+ $('sendDialog').showModal();
+};
+$('sendAI').onclick=async()=>{
+ const note=$('preview').value.trim();if(!note){$('preview').focus();return;}
+ const run=++aiRun;$('sendAI').disabled=true;$('sendDialog').close();
+ $('aiAnswer').hidden=false;$('reply').textContent='正在等待 AI 复核…';
+ try{
+  const res=await fetch('/api/review',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({note})});
+  const x=await res.json();if(!res.ok)throw Error(x.error||'未获得回复。');
+  if(run===aiRun)$('reply').textContent=x.reply;
+ }catch(e){if(run===aiRun)$('reply').textContent='复核未完成：'+e.message;}
+ finally{if(run===aiRun)$('sendAI').disabled=false;}
+};
+render();status();
+if(location.protocol!=='file:'&&['127.0.0.1','localhost'].includes(location.hostname))fetch('/api/status').then(r=>r.ok?r.json():null).then(x=>{if(x){config=x;status();}}).catch(()=>{});
+</script></body></html>
